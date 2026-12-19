@@ -1,4 +1,6 @@
-# 🩺 Projeto: Health Analytics – Redução de Custos com Plano de Saúde
+# Health Analytics | Custos do plano de saúde corporativo
+
+Quais características estão associadas a gastos mais altos com o plano de saúde? O estudo explora essa pergunta em uma amostra de **1.338 colaboradores** usando análise exploratória, regressão linear e dashboards.
 
 ## 📍 Contexto
 
@@ -18,15 +20,11 @@ Foi criado um framework de análise de dados com as seguintes etapas:
 - Criação de Tabelas Dinâmicas, Gráficos e Dashboards
 - Análise SWOT para identificar riscos e oportunidades
 
-## 📊 Resultados
+## 📊 Resultados preliminares
 
-- 🚬 **61,98%** dos maiores custos vieram de colaboradores fumantes
-- ⚖️ IMC elevado apresentou forte impacto nos gastos
-- 👶 Número de filhos teve influência moderada
+Na amostra, o tabagismo e o índice de massa corporal (IMC) elevado se destacaram pela associação com gastos maiores. O número de filhos apresentou uma associação mais moderada.
 
-## 📌 Conclusão
-
-Os principais fatores associados ao aumento de custos foram **tabagismo** e **obesidade**. A empresa deve priorizar ações focadas nesses grupos para otimizar os investimentos em saúde corporativa.
+Essas associações ajudam a formular hipóteses para programas de prevenção. Para avaliar a economia gerada por uma ação, seria preciso acompanhar os custos após sua implementação e compará-los com os de um grupo semelhante.
 
 ## ✅ Recomendações
 
@@ -37,4 +35,4 @@ Os principais fatores associados ao aumento de custos foram **tabagismo** e **ob
 
 ---
 
-📈 Este projeto é um case de sucesso em **Análise de Dados aplicada à Saúde Corporativa**, reforçando a importância da inteligência de dados na tomada de decisão estratégica.
+[Marcos Feitosa](https://www.linkedin.com/in/marcosfeitosa-analista/) · [Portfólio de dados e BI](https://marcosfeitosa-dev.com.br/)
